@@ -14,3 +14,14 @@ ul { padding-left: 22px; }
 li { margin: 6px 0; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
 footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 16px 40px; }
+.get { text-align: center; margin: 4px 0 26px; }
+.badge { display: inline-block; line-height: 0; }
+.badge svg { display: block; }
+.get .muted { margin: 10px 0 0; }
+/* in-app browsers (TikTok, Instagram): point at their menu, store.js shows it */
+.hint { position: fixed; inset: 0; z-index: 10; display: none; background: rgba(14, 6, 30, .82); }
+.hint.on { display: block; }
+.hint svg { position: absolute; top: calc(10px + env(safe-area-inset-top)); right: 18px; }
+.hint .bubble { position: absolute; top: calc(120px + env(safe-area-inset-top)); left: 16px; right: 16px; margin: 0 auto; max-width: 360px; padding: 18px 20px; border-radius: 22px; background: #fff; color: #1e1b2e; font-size: 21px; line-height: 1.3; }
+.hint .close { display: block; margin-top: 12px; font-size: 15px; opacity: .6; }
+.hint .dots { font-weight: 900; padding: 0 8px; border-radius: 10px; background: #1e1b2e; color: #fff; }
