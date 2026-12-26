@@ -1,0 +1,7 @@
+:root { --bg: #fffafb; --card: #fdeff4; --line: #f6d5e1; --accent: #b0124f; }
+@media (prefers-color-scheme: dark) { :root { --bg: #150c12; --card: #241320; --line: #3d2034; --accent: #ff8cbc; } }
+header { background: linear-gradient(120deg, #2b0a1e, #a80f4d 50%, #e2246f 85%, #ff8a9a); }
+header img { display: block; margin: 0 auto 14px; border-radius: 22px; box-shadow: 0 8px 22px rgba(0, 0, 0, .3); }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 12px; }
+@media (max-width: 560px) { .shots { grid-template-columns: 1fr; } }
